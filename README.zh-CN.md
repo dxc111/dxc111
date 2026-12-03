@@ -30,7 +30,7 @@ flowchart LR
 | **[Archilore（筑界）](https://github.com/dxc111/archilore)** | `Tauri 2` · `React 19` · `Rust (8 Crates)` · `Rig 0.45` · `SQLite FTS5` | **本地优先 AI 长篇共创工作台与 Rust Agent Harness。** 落地缓存稳定的 `L0–L3` 分层上下文装配（跨模式 System 前缀 **100% 字节一致**）、`L0–L5` 整级无损预算降级、16 工具治理与创作者终审提议卡（HITL）、断点续传记忆蒸馏，内置 **7 维度 17/17（100%）通过的离线确定性评测套件**（`87` 项前端单测 + `91` 项 Rust 测试，macOS 安装包仅 `11.0 MiB`）。 |
 | **[Unweft](https://github.com/dxc111/unweft)** | `Rust 2024` · `WebAssembly` · `lopdf` · `skrifa` · `hayro` | **纯 Rust 单模块 WASM 本地 PDF 结构化解析引擎。** 浏览器 `Worker` 与原生 CLI 同源运行，零数据上传，攻克双栏阅读顺序重建、跨栏/跨页中英文续段、矢量三线表拓扑恢复与 `3x` 高清公式保留；在 **34 份 / 1,942 页**真实语料上实现双端 **34/34 结构一致**（**82** 项单测、**2,939** 张 PNG 零全白）。 |
 | **[Pageweft](https://github.com/dxc111/page-weft)** | `TypeScript` · `Effect` · `Chromium Layout` · `pdf-lib` | **零第三方分页依赖的同构 HTML/CSS 分页预览与 PDF 导出引擎。** 共享内核贯通浏览器 `PaginatedView`、Node `renderPdf()` 与免二次排版的桌面 `completePdf()` 后处理；实测 **500 页 / 8 万节点总分页 ~498 ms**（单批阻塞 `≤ 12.4 ms < 16.6 ms` 帧预算），支持 `@page` 命名混合纸型、跨页脚注、右侧批注与多轮收敛目录（**56** 个测试套件与 **21** 类交互模板）。 |
-| **[prosemirror-docx](https://github.com/dxc111/prosemirror-docx)** | `TypeScript` · `ProseMirror` · `OOXML` | 深度增强的 ProseMirror 转 Word（`.docx`）高保真导出引擎，支持 9 级混合编号、连续多栏分节、原生书签、交叉引用、题注、脚注与批注（累计 **215+** 次提交）。 |
+| **[prosemirror-docx](https://github.com/dxc111/prosemirror-docx)** | `TypeScript` · `ProseMirror` · `OOXML` | 深度增强的 ProseMirror 转 Word（`.docx`）高保真导出引擎，支持 9 级混合编号、连续多栏分节、原生书签、交叉引用、题注、脚注与批注（**5 年+** 生产演进，**30** 项 OOXML 结构回归测试）。 |
 | **[agent-work-harness](https://github.com/dxc111/agent-work-harness)** | `Python` · `Agent Tooling` | 面向 AI Coding Agent 的实证驱动开发规程、重构验证闭环与确定性质量门禁。 |
 
 ---
